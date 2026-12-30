@@ -29,6 +29,4 @@ To model a stepped rectangular base with a hollow cylindrical boss and cutouts u
 
 The output shows the stepped base, side notch and cylindrical boss with a central opening.
 
-## CAD / Simulation File
 
-[Open or download the uploaded file](212224080013%20EXP%202%20A.1.stp)
